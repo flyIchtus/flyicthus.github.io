@@ -1,0 +1,33 @@
+# -----------------------------------------------------------------------------
+# Site Settings (Core Academic Metadata)
+# -----------------------------------------------------------------------------
+title: "Research ideas, clement.brochet"
+description: "Research and engineering in AI-NWP"
+url: "https://yourusername.github.io" # Replace with your GitHub Pages URL
+baseurl: ""                            # Leave empty if repo is named yourusername.github.io
+
+# -----------------------------------------------------------------------------
+# Theme Selection (Clean, Sober Layout)
+# -----------------------------------------------------------------------------
+theme: jekyll-theme-minimal            # Native, minimal layout supported by GitHub Pages
+
+# -----------------------------------------------------------------------------
+# Author Info & Social Sidebar Links
+# -----------------------------------------------------------------------------
+author:
+  name: "Clément Brochet"
+  email: "clement brochet is working in FRance at meteo"
+  google_scholar: "https://google.com"
+  orcid: "https://orcid.org"
+  github: "flyIchtus"
+# -----------------------------------------------------------------------------
+# Build Settings & Academic Extensions
+# -----------------------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag # Automatically optimizes search engine and social previews
+
+# MathJax support for equations (true/false)
+mathjax: true

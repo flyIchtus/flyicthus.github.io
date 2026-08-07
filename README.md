@@ -33,7 +33,7 @@ The rapid development of AI models dedicated to Numerical Weather Prediction has
         [//] # (TODO: develop this part and search references)
         The neural networks very often incorporate heuristic biases related to the structure of the problem they try to learn. In particular, AI-NWP models very often embed geometrical representations of the fields, whether it's through tokenizing chunks of the sphere (transformer-based), computing coefficients on kernel decompositions (Fourier and Spherical Harmonics Neural Operators) or connected meshes over the computing domains (graph-base networks). The interpretability task is to inspect internal activations of the neural networks to check that they map consistenly (in terms of geometry) to the predicted fields. \
 
-1. Diagnostic convection-scale consistency
+# 1. Diagnostic convection-scale consistency
     a. Event-driven evaluation \
         Build a catalogue of single events \
         Dedicated expertise from forecasters \
@@ -46,7 +46,7 @@ The rapid development of AI models dedicated to Numerical Weather Prediction has
         Identify a catalog of key components known to be crucial to representing convection (cold pools, density current, low-level jets, presence of a mesocyclone) \
         Track these components across a variety of events and compare their key attributes ( following the structure, amplitude, localisation ideas) between observations, analysis, models. \
 
-2. Bringing more physical heuristics into neural networks \
+# 2. Bringing more physical heuristics into neural networks \
     a. Choices of architecture \
         Bringing height as a dimension into graph neural networks \
     b. Predictands, predictors and loss functions \
@@ -56,7 +56,7 @@ The rapid development of AI models dedicated to Numerical Weather Prediction has
     c. Formulation of problems \
         Reformulate regression into classification where needed \
 
-3. Look for interpretability keys \
+# 3. Look for interpretability keys \
     a. Spatio-temporal consistency of prediction with network activations \
 
     b. Study the approximation dynamics throughout layers \
